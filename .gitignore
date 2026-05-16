@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OSMnx / notebook cache
+notebooks/cache/
+
+# Large data files
+*.graphml
+*.geojson
+*.gpkg
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Generated outputs
+outputs/maps/
+outputs/figures/
